@@ -1,7 +1,7 @@
 {
   "id": "sorting-list",
   "name": "Sorting List",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "minAppVersion": "1.6.7",
   "description": "Sort Markdown lists and table rows from the context menu, with pinyin ordering for Chinese text and support for nested lists.",
   "author": "B-52405",

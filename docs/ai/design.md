@@ -17,7 +17,7 @@
 
 版本以 [manifest.json](../../manifest.json) 为准。构建输出可直接安装的 `dev/build/sorting-list/` 目录和 `dev/artifacts/sorting-list-<version>.zip`。构建产物、验收结果和 `dev/cache/` 下的缓存均不提交。
 
-发布时先将版本变更和 [CHANGELOG](../../CHANGELOG.md) 推到默认分支，再为同一提交推送与清单版本完全一致的 `X.Y.Z` 标签，省略 `v` 前缀。[发布工作流](../../.github/workflows/release.yml) 在只读任务中核对版本并执行上述检查和构建。通过后，独立任务为 `main.js`、`manifest.json` 和安装 ZIP 生成构建证明，并将三份文件附到正式 GitHub Release。
+发布时先将版本变更和 [CHANGELOG](../../CHANGELOG.md) 推到默认分支，再为同一提交推送与清单版本完全一致的 `X.Y.Z` 标签，省略 `v` 前缀。[发布工作流](../../.github/workflows/release.yml) 在只读任务中核对版本并执行上述检查和构建。通过后，独立任务为 `main.js` 和 `manifest.json` 生成构建证明，并将这两个文件附到正式 GitHub Release。ZIP 仅用于本地安装。发布后核对[社区目录](https://community.obsidian.md/plugins/sorting-list)的版本和审核状态。
 
 日常集成验证使用独立配置目录和临时库。分别检查源码模式与实时预览中的列表层级、表格目标列、一次撤销和旧代码块渲染。测试实例退出后清理临时库。
 

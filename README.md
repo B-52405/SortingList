@@ -6,6 +6,8 @@ Sort Markdown lists and tables from the context menu in Obsidian. Sorting List u
 
 ## Quick start
 
+Install [Sorting List](https://community.obsidian.md/plugins/sorting-list) from **Settings → Community plugins → Browse** and enable it.
+
 In Live Preview or Source mode, right-click a list item or table cell and choose **Sort**. No selection is needed.
 
 - **Lists** — Sort items at the same level. Each item keeps its nested list and checkbox state. Numbered lists retain their starting number.
@@ -37,6 +39,8 @@ Each sort edits the note once. Undo it with `Ctrl+Z` or `Cmd+Z`. Later edits kee
 在 Obsidian 编辑器中右键排列 Markdown 列表或表格。中文按拼音排序，英文字母忽略大小写，数字逐字符比较（`A10` 排在 `A2` 前）。
 
 ### 快速开始
+
+在「设置 → 第三方插件 → 浏览」中搜索并安装 [Sorting List](https://community.obsidian.md/plugins/sorting-list)，然后启用。
 
 在实时预览或源码模式中，右键单击列表项或表格单元格，选择「排序」。无需选中文字。
 

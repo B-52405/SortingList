@@ -25,7 +25,7 @@ export function registerLegacyPreview(plugin: Plugin, onError: (error: unknown) 
           return { row, key: row.textContent?.trim() || items[index]! };
         });
         entries.sort((a, b) => compareText(a.key, b.key));
-        const sorted = el.ownerDocument.createDocumentFragment();
+        const sorted = createFragment();
         for (const { row } of entries) sorted.appendChild(row);
         list.replaceChildren(sorted);
         return;
