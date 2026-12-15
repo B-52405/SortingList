@@ -1,0 +1,9 @@
+node_modules/
+main.js
+dev/artifacts/
+dev/build/
+dev/cache/
+*.log
+.env*
+.DS_Store
+Thumbs.db
